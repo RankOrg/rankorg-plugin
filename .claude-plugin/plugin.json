@@ -1,0 +1,24 @@
+{
+  "name": "rankorg",
+  "displayName": "RankOrg SEO Blog",
+  "version": "1.0.0",
+  "description": "Run an SEO blog by conversation with the hosted RankOrg MCP server: research keywords and topical maps, plan, write, schedule and publish SEO articles, and track Google search performance. Sign in with your RankOrg account on first connect.",
+  "author": {
+    "name": "RankOrg",
+    "url": "https://rankorg.com"
+  },
+  "homepage": "https://rankorg.com",
+  "privacyPolicyUrl": "https://rankorg.com/privacy-policy",
+  "repository": "https://github.com/RankOrg/rankorg-plugin",
+  "license": "MIT",
+  "keywords": [
+    "rankorg",
+    "rankorg mcp",
+    "rankorg seo blog",
+    "seo",
+    "blog",
+    "keyword research",
+    "content marketing"
+  ],
+  "logo": "assets/logo.png"
+}

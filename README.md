@@ -17,10 +17,9 @@ Google can index.
 
 | File | What it is |
 |---|---|
-| `.mcp.json` | The hosted RankOrg MCP server, `https://rankorg.com/api/mcp` |
+| `mcp.json`, `.mcp.json` | The hosted RankOrg MCP server, `https://rankorg.com/api/mcp` (one file under both names) |
 | `skills/rankorg/SKILL.md` | A skill that teaches the agent how to use the tools well |
-| `.plugin/plugin.json` | The plugin manifest ([Open Plugins](https://open-plugins.com)) |
-| `.grok-plugin/plugin.json`, `.claude-plugin/plugin.json` | The same manifest where Grok Build and Claude Code look for it |
+| `plugin.json` in `.cursor-plugin/`, `.grok-plugin/`, `.claude-plugin/` and `.plugin/` | The plugin manifest, the same file where Grok, Cursor and Claude Code each look for it |
 
 ## Install
 
